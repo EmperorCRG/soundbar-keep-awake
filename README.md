@@ -4,7 +4,7 @@ An offline Windows tray app for a PC-connected soundbar that goes into standby w
 
 ## Download and install
 
-Download **SoundbarKeepAwake-v2.0.0.zip** from [Releases](https://github.com/ChiragGH/soundbar-keep-awake/releases/latest), extract it, and double-click **SoundbarKeepAwake-Setup.exe**. Setup is a compiled executable too; it does not run a shell or script. You may instead run `SoundbarKeepAwake.exe --install` directly.
+Download **SoundbarKeepAwake-v2.0.0.zip** from [Releases](https://github.com/EmperorCRG/soundbar-keep-awake/releases/latest), extract it, and double-click **SoundbarKeepAwake-Setup.exe**. Setup is a compiled executable too; it does not run a shell or script. You may instead run `SoundbarKeepAwake.exe --install` directly.
 
 Installation copies the app to `%LOCALAPPDATA%\Programs\SoundbarKeepAwake`, adds a Start menu shortcut, enables startup for your Windows account, and starts the app in the tray. It replaces the version 1 Startup shortcut, stops only the old installed soundbar PowerShell process, and backs up the old files in `legacy-backup`.
 
